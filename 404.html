@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found</title>
+  <script>
+    const normalizedPath = window.location.pathname.replace(/\/+$/, "").toLowerCase();
+    if (normalizedPath === "/ingendns") {
+      const target = "https://pkmdinesh.github.io/iNGenDNS/";
+      window.location.replace(target + window.location.search + window.location.hash);
+    }
+  </script>
+</head>
+<body>
+  <h1>Page not found</h1>
+  <p>Looking for <a href="https://pkmdinesh.github.io/iNGenDNS/">iNGenDNS</a>?</p>
+</body>
+</html>
